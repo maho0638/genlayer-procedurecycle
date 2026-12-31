@@ -1,0 +1,3 @@
+genlayer-py @ git+https://github.com/genlayerlabs/genlayer-py@49d0ef7e2f351104087b2ead974942ac5d9b9fd9
+genlayer-test @ git+https://github.com/genlayerlabs/genlayer-testing-suite@996437754447036789ee9ee093e829ad9ee34447
+genvm-linter @ git+https://github.com/genlayerlabs/genvm-linter@75f024cc822a94be1f4b01ceb2dac77104d3e2e2
